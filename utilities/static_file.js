@@ -2,7 +2,7 @@ const fs = require('fs');
 const path = require('path');
 const { mimeTypes } = require('./mime');
 
-const staticFile = function (res, filePath, extname) {
+const staticFile = function (res, filePath, extname, headers = {}) {
   const safePath = path.normalize(filePath).replace(/^(\.\.[/\\])+/, '');
   const fullPath = path.join(__dirname, '..', 'public', safePath);
 
@@ -13,7 +13,7 @@ const staticFile = function (res, filePath, extname) {
       return;
     }
 
-    res.writeHead(200, { 'Content-Type': mimeTypes[extname] });
+    res.writeHead(200, { 'Content-Type': mimeTypes[extname], ...headers });
     res.end(data);
   });
 };

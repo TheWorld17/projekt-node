@@ -1,0 +1,38 @@
+.logout-form {
+  position: fixed;
+  top: 18px;
+  right: 18px;
+  z-index: 9999;
+  margin: 0;
+}
+
+.logout-button {
+  padding: 10px 16px;
+  color: #ffffff;
+  background: #111111;
+  border: 1px solid rgba(255, 255, 255, 0.35);
+  font-size: 12px;
+  font-weight: 800;
+  letter-spacing: 1px;
+  line-height: 1;
+  text-decoration: none;
+  text-transform: uppercase;
+  box-shadow: 0 8px 22px rgba(0, 0, 0, 0.18);
+  cursor: pointer;
+}
+
+.logout-button:hover {
+  color: #ffffff;
+  background: #c4a148;
+}
+
+@media (max-width: 640px) {
+  .logout-form {
+    top: 12px;
+    right: 12px;
+  }
+
+  .logout-button {
+    padding: 9px 12px;
+  }
+}
