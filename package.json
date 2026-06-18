@@ -1,0 +1,13 @@
+{
+  "name": "zadanka3232",
+  "version": "1.0.0",
+  "description": "Serwer Node.js do udostepniania plikow statycznych.",
+  "main": "index.js",
+  "private": true,
+  "scripts": {
+    "start": "node index.js"
+  },
+  "engines": {
+    "node": ">=20.0.0 <25.0.0"
+  }
+}
